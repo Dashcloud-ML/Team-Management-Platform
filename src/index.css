@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default theme (Indigo) — overridden at runtime by the theme picker */
+:root {
+  --brand-50: 238 244 255;
+  --brand-100: 221 231 255;
+  --brand-500: 71 87 214;
+  --brand-600: 58 69 184;
+  --brand-700: 48 56 147;
+  --brand-900: 30 34 81;
+}
+
+/* Reusable component classes so JSX stays clean */
+@layer components {
+  .input {
+    @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm
+           focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-100;
+  }
+  .btn-primary {
+    @apply w-full rounded-lg bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white
+           hover:bg-brand-700 disabled:opacity-50 transition-colors;
+  }
+  .label {
+    @apply mb-1 block text-sm font-medium text-slate-700;
+  }
+  .error-text {
+    @apply mt-1 text-xs text-red-600;
+  }
+}
