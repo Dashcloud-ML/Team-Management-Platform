@@ -2,7 +2,7 @@
 
 A production-style project management application (Jira/Asana/Trello class) built as a React.js full-time evaluation assignment. All 12 functional modules implemented.
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** https://team-management-platform-six.vercel.app/
 
 ## Demo accounts
 
